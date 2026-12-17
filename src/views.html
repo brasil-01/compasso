@@ -1,0 +1,216 @@
+<main class="wrap">
+
+  <!-- ============ INÍCIO ============ -->
+  <section class="view on" id="view-inicio">
+    <div class="hero">
+      <div>
+        <span class="eyebrow">Diagnóstico · Estratégia · Multicultural</span>
+        <h1>Entenda seu negócio <em>por inteiro</em> — e saiba o que fazer depois.</h1>
+        <p class="lead">24 perguntas em 8 fases, um radar de maturidade e uma biblioteca viva de conceitos: das escolas clássicas de mercado às estratégias chinesas, japonesas, árabes, russas e indianas — usadas juntas, não uma contra a outra.</p>
+        <div class="cta-row">
+          <button class="btn" onclick="go('diagnostico')">Começar diagnóstico →</button>
+          <button class="btn ghost" onclick="go('conceitos')">Ver os 40 conceitos</button>
+        </div>
+      </div>
+      <div class="hero-card">
+        <svg class="compass-big" viewBox="-22 -10 284 262" aria-label="Rosa dos ventos das 8 fases">
+          <g stroke="#e9e2d5" stroke-width="1">
+            <circle cx="120" cy="120" r="96" fill="none"/><circle cx="120" cy="120" r="66" fill="none"/><circle cx="120" cy="120" r="36" fill="none"/>
+            <line x1="120" y1="18" x2="120" y2="222"/><line x1="18" y1="120" x2="222" y2="120"/>
+            <line x1="45" y1="45" x2="195" y2="195"/><line x1="195" y1="45" x2="45" y2="195"/>
+          </g>
+          <polygon points="120,40 176,112 152,176 96,168 64,120 80,72" fill="rgba(14,107,91,.10)" stroke="#0e6b5b" stroke-width="1.6"/>
+          <g font-family="system-ui" font-size="9.5" fill="#6b7873" text-anchor="middle">
+            <text x="120" y="12">PROPÓSITO</text>
+            <text x="120" y="234">EXECUÇÃO</text>
+            <text x="16" y="123">MODELO</text>
+            <text x="224" y="123">INOVAÇÃO</text>
+            <text x="46" y="36">CONTEXTO</text>
+            <text x="196" y="36">ESTRATÉGIA</text>
+            <text x="44" y="204">OPERAÇÃO</text>
+            <text x="196" y="204">CLIENTE</text>
+          </g>
+          <g fill="#0e6b5b"><circle cx="120" cy="40" r="4"/><circle cx="176" cy="112" r="4"/><circle cx="152" cy="176" r="4"/><circle cx="96" cy="168" r="4"/><circle cx="64" cy="120" r="4"/><circle cx="80" cy="72" r="4"/></g>
+          <circle cx="120" cy="120" r="5" fill="#c07c22"/>
+        </svg>
+        <p class="cap">As 8 fases do Compasso — cada análise nova afina a bússola.</p>
+      </div>
+    </div>
+
+    <div class="grid3">
+      <div class="card">
+        <span class="num">01 · DIAGNÓSTICO</span>
+        <h3>Onde você está</h3>
+        <p>Ikigai do fundador + 24 perguntas com escala de evidência. Não é opinião: é o que existe, o que está no papel e o que é medido.</p>
+      </div>
+      <div class="card">
+        <span class="num">02 · LEITURA</span>
+        <h3>O que os números dizem</h3>
+        <p>Radar das 8 fases, índice de maturidade e as 3 fases mais frágeis — com o primeiro passo concreto em cada uma.</p>
+      </div>
+      <div class="card">
+        <span class="num">03 · AÇÃO</span>
+        <h3>Com o que trabalhar</h3>
+        <p>40 conceitos filtráveis por cultura e fase, com aplicação prática, maturidade e o que complementa o quê.</p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <div>
+        <h2>Culturas que se somam</h2>
+        <p>Cada tradição resolve uma parte do problema. O Compasso empilha por fase, em vez de escolher um "jeito certo".</p>
+      </div>
+    </div>
+    <div class="strip">
+      <span class="flag">🇨🇳 <b>China</b> · terreno, guanxi, timing</span>
+      <span class="flag">🇯🇵 <b>Japão</b> · kaizen, omotenashi, hoshin</span>
+      <span class="flag">🇸🇦 <b>Mundo árabe</b> · amanah, karam, mudaraba</span>
+      <span class="flag">🇷🇺 <b>Rússia</b> · xadrez, redundância, barganha</span>
+      <span class="flag">🇮🇳 <b>Índia</b> · jugaad, arthashastra</span>
+      <span class="flag">🇩🇪 <b>Alemanha</b> · mittelstand</span>
+      <span class="flag">🇮🇱 <b>Israel</b> · chutzpah</span>
+      <span class="flag">🇸🇪 <b>Nórdicos</b> · lagom</span>
+      <span class="flag">🇿🇦 <b>África</b> · ubuntu</span>
+      <span class="flag">🇧🇷 <b>Brasil</b> · cordialidade</span>
+      <span class="flag">🌐 <b>Ocidental</b> · Porter, Canvas, Lean</span>
+    </div>
+
+    <div class="section-head">
+      <div>
+        <h2>O caminho em 8 fases</h2>
+        <p>Construído de baixo para cima: sem propósito e contexto, qualquer ferramenta de estratégia vira planilha bonita.</p>
+      </div>
+      <button class="btn ghost small" onclick="go('diagnostico')">Ir ao diagnóstico →</button>
+    </div>
+    <div class="phases" id="homePhases"></div>
+  </section>
+
+  <!-- ============ DIAGNÓSTICO ============ -->
+  <section class="view" id="view-diagnostico">
+    <div class="diag-head">
+      <div>
+        <span class="eyebrow">Fase 0 → 7</span>
+        <h2 style="font-size:clamp(25px,3vw,34px);margin-top:6px">Diagnóstico do negócio</h2>
+        <p class="lead" style="font-size:15.5px;margin-top:6px">Responda com honestidade sobre o que <b>existe hoje</b>, não sobre o que você pretende fazer.</p>
+      </div>
+      <button class="btn ghost small" onclick="resetDiag()">Limpar respostas</button>
+    </div>
+
+    <div class="steps">
+      <span class="st on" id="stepIk"><i>1</i> Ikigai</span>
+      <span class="st" id="stepQ"><i>2</i> 24 perguntas</span>
+      <span class="st" id="stepR"><i>3</i> Radar &amp; plano</span>
+    </div>
+    <div class="bar"><div id="progBar"></div></div>
+
+    <div class="ikigai-box">
+      <span class="eyebrow">Fase 0 · Fundamento</span>
+      <h3 style="font-size:20px;margin:6px 0 4px">Seu ikigai em 4 linhas</h3>
+      <p style="font-size:14px;color:var(--ink-2);margin:0">O que você ama, o que o mundo precisa, no que você é bom e pelo que as pessoas pagam. Sem isso, toda análise abaixo distorce.</p>
+      <div class="ikigai-grid">
+        <div><label for="ik1">O que você ama fazer</label><input type="text" id="ik1" placeholder="ex.: ensinar e organizar processos"></div>
+        <div><label for="ik2">O que o mundo (seu mercado) precisa</label><input type="text" id="ik2" placeholder="ex.: pequenos negócios entenderem seus números"></div>
+        <div><label for="ik3">No que você é bom</label><input type="text" id="ik3" placeholder="ex.: diagnóstico rápido e franco"></div>
+        <div><label for="ik4">Pelo que as pessoas pagam hoje</label><input type="text" id="ik4" placeholder="ex.: consultoria avulsa, planilhas prontas"></div>
+      </div>
+    </div>
+
+    <div id="questions"></div>
+
+    <div class="sticky-actions">
+      <span class="info" id="qInfo">0 de 24 respondidas</span>
+      <button class="btn" onclick="calc()">Calcular meu radar →</button>
+    </div>
+  </section>
+
+  <!-- ============ RADAR ============ -->
+  <section class="view" id="view-radar">
+    <div class="diag-head">
+      <div>
+        <span class="eyebrow">Leitura</span>
+        <h2 style="font-size:clamp(25px,3vw,34px);margin-top:6px">Radar &amp; plano de ação</h2>
+        <p class="lead" style="font-size:15.5px;margin-top:6px">As 3 fases mais frágeis primeiro — com o conceito certo e o primeiro passo.</p>
+      </div>
+      <div style="display:flex;gap:9px;flex-wrap:wrap">
+        <button class="btn ghost small" onclick="go('diagnostico')">Revisar respostas</button>
+        <button class="btn small" onclick="saveAnalysis()">Salvar no histórico</button>
+      </div>
+    </div>
+    <div id="radarBody"></div>
+  </section>
+
+  <!-- ============ GUIA · 12 PONTOS ============ -->
+  <section class="view" id="view-guia">
+    <span class="eyebrow">Referência</span>
+    <h2 style="font-size:clamp(25px,3vw,34px);margin:6px 0 6px">12 pontos que você precisa analisar</h2>
+    <p class="lead" style="font-size:15.5px;margin-bottom:22px">O mapa completo do que um negócio precisa olhar. As 8 fases do diagnóstico cobrem estes 12 pontos; use esta lista como checklist de auditoria.</p>
+    <div class="guide-grid" id="guideGrid"></div>
+    <div class="card" style="margin-top:20px;background:linear-gradient(150deg,#fffdf9,#f4f9f6)">
+      <h3 style="font-size:17.5px;margin-bottom:6px">Regra de ouro do método</h3>
+      <p>Nenhum conceito aqui substitui outro: <b>propósito</b> filtra, <b>contexto</b> limita, <b>estratégia</b> escolhe, <b>modelo</b> viabiliza, <b>operação</b> entrega, <b>cliente</b> sustenta, <b>inovação</b> renova, <b>execução</b> prova. E o uso de estratagemas competitivas é sempre direcionado ao concorrente e ao mercado — <b>nunca ao cliente</b>: transparência (amanah) vence qualquer atalho.</p>
+    </div>
+  </section>
+
+  <!-- ============ CONCEITOS ============ -->
+  <section class="view" id="view-conceitos">
+    <div class="diag-head">
+      <div>
+        <span class="eyebrow">Biblioteca viva · <span id="conceptCount">40</span> conceitos</span>
+        <h2 style="font-size:clamp(25px,3vw,34px);margin-top:6px">Conceitos de análise</h2>
+        <p class="lead" style="font-size:15.5px;margin-top:6px">Cada card traz o que é, como aplicar esta semana e o que complementa. A biblioteca recebe novos conceitos toda semana.</p>
+      </div>
+      <button class="btn ghost small" onclick="go('evolucao')">Propor um conceito →</button>
+    </div>
+    <div class="filters" id="filters"></div>
+    <div class="cgrid" id="conceptGrid"></div>
+  </section>
+
+  <!-- ============ EVOLUÇÃO ============ -->
+  <section class="view" id="view-evolucao">
+    <span class="eyebrow">O site que não para de aprender</span>
+    <h2 style="font-size:clamp(25px,3vw,34px);margin:6px 0 6px">Evolução</h2>
+    <p class="lead" style="font-size:15.5px;margin-bottom:22px">Seu histórico de diagnósticos, o changelog do método e o canal para propor conceitos novos. Cada conceito tem versão: nada aqui é definitivo.</p>
+
+    <div class="card" style="margin-bottom:18px">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px">
+        <h3 style="font-size:19px">Seu histórico</h3>
+        <span style="font-size:12.5px;color:var(--ink-3)">salvo neste navegador</span>
+      </div>
+      <div id="histBody"></div>
+    </div>
+
+    <div class="grid2" style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+      <div class="card">
+        <h3 style="font-size:19px;margin-bottom:12px">Changelog do método</h3>
+        <div class="timeline" id="changelog"></div>
+      </div>
+      <div class="card">
+        <h3 style="font-size:19px;margin-bottom:6px">Propor um conceito</h3>
+        <p style="font-size:13.8px;color:var(--ink-2);margin-bottom:12px">Todo conceito aprovado entra na biblioteca com autor e versão. Pode ser de qualquer tradição — indígena, africana, árabe, asiática, latino-americana.</p>
+        <form id="contribForm" onsubmit="return enviarContribuicao(event)">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+            <div><label for="cnome">Nome</label><input type="text" id="cnome" required placeholder="ex.: Sankofa"></div>
+            <div><label for="ccult">Cultura / origem</label><input type="text" id="ccult" required placeholder="ex.: Akan · Gana"></div>
+          </div>
+          <div style="margin-top:10px"><label for="cfase">Fase principal</label><select id="cfase"></select></div>
+          <div style="margin-top:10px"><label for="cres">O que é (1 frase)</label><input type="text" id="cres" required placeholder="Resumo do conceito"></div>
+          <div style="margin-top:10px"><label for="capl">Como aplicar no negócio</label><textarea id="capl" required placeholder="Uma ação concreta para esta semana"></textarea></div>
+          <div style="margin-top:10px"><label for="caut">Seu nome (opcional)</label><input type="text" id="caut" placeholder="para crédito"></div>
+          <button class="btn" type="submit" style="margin-top:14px;width:100%;justify-content:center">Enviar proposta</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Compasso · análise empresarial multicultural — conteúdo educacional, sem promessa de resultado.</span>
+    <span id="footStatus">biblioteca local · v1.0</span>
+  </div>
+</footer>
+
+<div class="modal" id="modal" onclick="if(event.target===this)fecharModal()">
+  <div class="modal-card" id="modalCard"></div>
+</div>
+<div class="toast" id="toast"></div>
